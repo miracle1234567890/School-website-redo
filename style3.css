@@ -1,0 +1,209 @@
+/* ===== Academics Section ===== */
+.academics {
+    background: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.academics h2 {
+    font-size: 2.2rem;
+    color: #ff69b4;
+    margin-bottom: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+.academics h2::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: gold;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* Faculties Section */
+.faculties-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.faculty-card {
+    background: #fdf5f7;
+    padding: 25px;
+    border-radius: 18px;
+    border-top: 6px solid gold;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faculty-card img {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+.faculty-card h3 {
+    color: #ff69b4;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.faculty-card p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.faculty-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Courses & Facilities Section */
+.courses-facilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 60px;
+    justify-content: center;
+}
+
+.courses,
+.facilities {
+    flex: 1 1 400px;
+    background: #fff5f8;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 6px solid #d4af37;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.courses h3,
+.facilities h3 {
+    color: #ff69b4;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.courses ul,
+.facilities ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.courses li,
+.facilities li {
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+    color: #333;
+}
+
+.courses li::before,
+.facilities li::before {
+    content: "✔";
+    color: gold;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.courses strong {
+    color: #d63384;
+}
+
+.courses:hover,
+.facilities:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .courses-facilities {
+        flex-direction: column;
+    }
+}
+
+body {
+    background: #ff69b4;
+}
+
+Nav ul {
+    List-style: none;
+    Display: flex;
+    Gap: 25px;
+}
+
+Nav ul li {
+    Display: inline;
+}
+
+Nav ul li a {
+    Text-decoration: none;
+    Font-weight: 600;
+    Color: #333;
+    Padding: 8px 12px;
+    Border-radius: 5px;
+    Transition: all 0.3s ease;
+}
+
+Nav ul li a:hover {
+    Background: #ff69b4;
+    Color: white;
+}
+
+Nav ul li a.active {
+    Background: gold;
+    Color: white;
+}
+
+@media (max-width: 768px) {
+    Header {
+        Flex-direction: column;
+        Align-items: flex-start;
+        Padding: 15px 20px;
+    }
+
+    Nav ul {
+        Flex-direction: column;
+        Width: 100%;
+        Margin-top: 10px;
+    }
+
+    Nav ul li {
+        Text-align: left;
+        Width: 100%;
+    }
+
+    Nav ul li a {
+        Display: block;
+        Width: 100%;
+        Padding: 12px;
+    }
+}
+
+Header {
+    Background: white;
+    Color: #333;
+    Padding: 15px 40px;
+    Display: flex;
+    Justify-content: space-between;
+    Align-items: center;
+    Position: sticky;
+    Top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    Font-size: 1.5rem;
+    Color: #ff69b4;
+    Font-weight: bold;
+}

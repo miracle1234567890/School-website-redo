@@ -1,0 +1,342 @@
+Header {
+    Background: white;
+    Color: #333;
+    Padding: 15px 40px;
+    Display: flex;
+    Justify-content: space-between;
+    Align-items: center;
+    Position: sticky;
+    Top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    Font-size: 1.5rem;
+    Color: #ff69b4;
+    Font-weight: bold;
+}
+
+Nav ul {
+    List-style: none;
+    Display: flex;
+    Gap: 25px;
+}
+
+Nav ul li {
+    Display: inline;
+}
+
+Nav ul li a {
+    Text-decoration: none;
+    Font-weight: 600;
+    Color: #333;
+    Padding: 8px 12px;
+    Border-radius: 5px;
+    Transition: all 0.3s ease;
+}
+
+Nav ul li a:hover {
+    Background: #ff69b4;
+    Color: white;
+}
+
+Nav ul li a.active {
+    Background: gold;
+    Color: white;
+}
+
+@media (max-width: 768px) {
+    Header {
+        Flex-direction: column;
+        Align-items: flex-start;
+        Padding: 15px 20px;
+    }
+
+    Nav ul {
+        Flex-direction: column;
+        Width: 100%;
+        Margin-top: 10px;
+    }
+
+    Nav ul li {
+        Text-align: left;
+        Width: 100%;
+    }
+
+    Nav ul li a {
+        Display: block;
+        Width: 100%;
+        Padding: 12px;
+    }
+}
+
+#admissions {
+    Background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+    Padding: 60px 20px;
+    Text-align: center;
+    Color: #333;
+}
+
+#admissions h2 {
+    Font-size: 2.5rem;
+    Color: #d63384;
+    Margin-bottom: 20px;
+    Text-transform: uppercase;
+    Letter-spacing: 2px;
+}
+
+#admissions p {
+    Max-width: 800px;
+    Margin: 0 auto 30px auto;
+    Font-size: 1.1rem;
+    Line-height: 1.8;
+    Color: #444;
+}
+
+.admissions-steps {
+    Display: grid;
+    Grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    Gap: 20px;
+    Margin-bottom: 50px;
+}
+
+.step {
+    Background: white;
+    Border: 2px solid #f8d210;
+    Border-radius: 12px;
+    Padding: 20px;
+    Box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    Transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step:hover {
+    Transform: translateY(-8px);
+    Box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.step h3 {
+    Font-size: 1.3rem;
+    Color: #d63384;
+    Margin-bottom: 10px;
+}
+
+.step p {
+    Font-size: 1rem;
+    Color: #555;
+}
+
+.admissions-faq {
+    Background: #fff;
+    Padding: 30px;
+    Border-radius: 15px;
+    Border: 2px solid #ffd700;
+    Box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    Text-align: left;
+    Margin-bottom: 40px;
+}
+
+.admissions-faq h3 {
+    Font-size: 1.8rem;
+    Margin-bottom: 20px;
+    Color: #d63384;
+    Text-align: center;
+}
+
+.faq-item {
+    Margin-bottom: 20px;
+}
+
+.faq-item h4 {
+    Font-size: 1.2rem;
+    Margin-bottom: 8px;
+    Color: #444;
+}
+
+.faq-item p {
+    Font-size: 1rem;
+    Color: #555;
+    Margin-left: 10px;
+}
+
+.apply-btn {
+    Display: inline-block;
+    Background: #d63384;
+    Color: white;
+    Font-size: 1.1rem;
+    Font-weight: bold;
+    Padding: 12px 30px;
+    Border-radius: 25px;
+    Text-decoration: none;
+    Transition: background 0.3s ease, transform 0.2s ease;
+    Border: 2px solid #ffd700;
+}
+
+.apply-btn:hover {
+    Background: #c2185b;
+    Transform: scale(1.05);
+    Box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+    #admissions {
+        Padding: 40px 15px;
+    }
+
+    #admissions h2 {
+        Font-size: 2rem;
+    }
+
+    .apply-btn {
+        Width: 100%;
+        Padding: 14px;
+        Font-size: 1rem;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #fff;
+    background: linear-gradient(135deg, #003366, #0066cc, #3399ff);
+    overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0, 15;
+}
+
+.hero::before {
+    width: 400px;
+    height: 400px;
+    background: #fff;
+    top: -100px;
+    left: -150px;
+}
+
+.hero::after {
+    width: 400px;
+    height: 400px;
+    background: #000;
+    bottom: -150px;
+    right: -200px;
+}
+
+.hero-overlay {
+    text-align: center;
+    padding: 40px;
+    z-index: 2;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.btn {
+    background: #ffcc00;
+    color: #000;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* 🌟 Campus Life Section */
+.campus-life {
+    padding: 80px 10%;
+    background: linear-gradient(135deg, #f8faff, #eef3ff);
+    text-align: center;
+}
+
+.campus-life h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+    /* deep blue */
+    font-weight: 700;
+}
+
+.campus-life .intro {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.7;
+}
+
+.campus-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.campus-card {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.campus-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #2563eb;
+    /* blue accent */
+}
+
+.campus-card p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.campus-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.15);
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+    .campus-life {
+        padding: 60px 5%;
+    }
+
+    .campus-life h2 {
+        font-size: 2rem;
+    }
+
+    .campus-card {
+        padding: 25px 20px;
+    }
+}

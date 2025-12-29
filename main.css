@@ -1,0 +1,232 @@
+/* Global Styles */
+• {
+    Margin: 0;
+    padding: 0;
+    Box-sizing: border-box;
+    Font-family: “Poppins”, sans-serif;
+}
+
+Body {
+    Line-height: 1.6;
+    Color: #333;
+    Background: #fafafa;
+}
+
+/* Hero */
+.hero {
+    Background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(“images/campus1.jpg”) center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    Font-size: 3rem;
+    Margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    Background: #ff9800;
+    Color: white;
+    Padding: 10px 20px;
+    Border-radius: 6px;
+    Text-decoration: none;
+    Font-weight: bold;
+}
+
+.hero .btn:hover {
+    background: #e68900;
+}
+
+/* Section Titles */
+Section h2 {
+    Text-align: center;
+    Margin: 40px 0 20px;
+    Font-size: 2rem;
+    Color: #2c3e50;
+}
+
+/* About */
+.about {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Courses & Facilities */
+.courses .grid {
+    Display: flex;
+    Flex-wrap: wrap;
+    Gap: 20px;
+    Justify-content: center;
+    Padding: 20px;
+}
+
+.courses .card {
+    Background: white;
+    Padding: 20px;
+    Border-radius: 10px;
+    Box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    Flex: 1;
+    Min-width: 250px;
+}
+
+/* Admissions */
+.admissions {
+    padding: 20px;
+}
+
+.admissions-steps {
+    Display: grid;
+    Grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    Gap: 15px;
+}
+
+.step {
+    Background: #f1f1f1;
+    Padding: 15px;
+    Border-radius: 8px;
+}
+
+.apply-btn {
+    Display: block;
+    Width: fit-content;
+    Margin: 20px auto;
+    Padding: 10px 20px;
+    Background: #2196f3;
+    Color: white;
+    Text-decoration: none;
+    Border-radius: 6px;
+}
+
+.apply-btn:hover {
+    background: #1976d2;
+}
+
+/* Stay Connected */
+.stay-connected {
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.stay-connected>div {
+    margin-bottom: 30px;
+}
+
+.testimonials blockquote {
+    Background: #fff;
+    Padding: 15px;
+    Border-left: 5px solid #ff9800;
+    Margin: 10px 0;
+    Border-radius: 6px;
+}
+
+.gallery-container {
+    Display: flex;
+    Gap: 10px;
+    Justify-content: center;
+    Flex-wrap: wrap;
+}
+
+.gallery-container img {
+    Width: 30%;
+    Border-radius: 8px;
+    Object-fit: cover;
+}
+
+/* Contact */
+.contact form {
+    Display: flex;
+    Flex-direction: column;
+    Gap: 10px;
+    Margin-top: 10px;
+}
+
+.contact input,
+.contact textarea {
+    Padding: 10px;
+    Border: 1px solid #ccc;
+    Border-radius: 6px;
+}
+
+.contact button {
+    Background: #4caf50;
+    Color: white;
+    Padding: 10px;
+    Border: none;
+    Border-radius: 6px;
+    Cursor: pointer;
+}
+
+.contact button:hover {
+    background: #388e3c;
+}
+
+/* Footer */
+Footer {
+    Background: #222;
+    Color: #ddd;
+    Text-align: center;
+    Padding: 15px;
+    Margin-top: 20px;
+}
+
+/* ======================
+   RESPONSIVE DESIGN
+   ====================== */
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .courses .grid {
+        Flex-direction: column;
+        Align-items: center;
+    }
+
+    .gallery-container img {
+        Width: 45%;
+    }
+
+    .admissions-steps {
+        Grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        Padding: 70px 15px;
+    }
+
+    .hero h1 {
+        Font-size: 2rem;
+    }
+
+    .hero p {
+        Font-size: 0.9rem;
+    }
+
+    .hero .btn {
+        Padding: 8px 16px;
+        Font-size: 0.9rem;
+    }
+
+    .gallery-container img {
+        Width: 100%;
+    }
+
+    Section h2 {
+        Font-size: 1.5rem;
+    }
+}
